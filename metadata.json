@@ -1,0 +1,6 @@
+{
+  "name": "Caixa Direto",
+  "description": "Sistema simples e direto de cobrança por valor integrado ao Mercado Pago e maquininha Point.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
